@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\data\\favoritestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\data\\favoritestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\data\\propertystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\data\\propertystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\data\\userstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\data\\userstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\controllers\\propertiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\controllers\\propertiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\controllers\\favoritescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\controllers\\favoritescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|c:\\users\\sukum\\onedrive\\dokumen\\favoriteproperty\\api\\favoriteproperty\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C52278-D1A0-4093-B086-A8D9E6F0B71D}|FavoriteProperty\\FavoriteProperty.csproj|solutionrelative:favoriteproperty\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PropertyStore.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Data\\PropertyStore.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Data\\PropertyStore.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Data\\PropertyStore.cs",
+              "RelativeToolTip": "FavoriteProperty\\Data\\PropertyStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:34:34.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FavoriteProperty\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:29:11.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserStore.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Data\\UserStore.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Data\\UserStore.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Data\\UserStore.cs",
+              "RelativeToolTip": "FavoriteProperty\\Data\\UserStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:28:20.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Models\\User.cs",
+              "RelativeToolTip": "FavoriteProperty\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:27:07.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Models\\Property.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Models\\Property.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Models\\Property.cs",
+              "RelativeToolTip": "FavoriteProperty\\Models\\Property.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:49:59.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Program.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Program.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Program.cs",
+              "RelativeToolTip": "FavoriteProperty\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:48:58.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FavoritesController.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Controllers\\FavoritesController.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Controllers\\FavoritesController.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Controllers\\FavoritesController.cs",
+              "RelativeToolTip": "FavoriteProperty\\Controllers\\FavoritesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:48:00.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PropertiesController.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Controllers\\PropertiesController.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Controllers\\PropertiesController.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Controllers\\PropertiesController.cs",
+              "RelativeToolTip": "FavoriteProperty\\Controllers\\PropertiesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:46:54.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FavoriteStore.cs",
+              "DocumentMoniker": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Data\\FavoriteStore.cs",
+              "RelativeDocumentMoniker": "FavoriteProperty\\Data\\FavoriteStore.cs",
+              "ToolTip": "C:\\Users\\sukum\\OneDrive\\Dokumen\\FavoriteProperty\\api\\FavoriteProperty\\Data\\FavoriteStore.cs",
+              "RelativeToolTip": "FavoriteProperty\\Data\\FavoriteStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:44:21.066Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
